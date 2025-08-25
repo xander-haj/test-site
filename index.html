@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethereal Bloom</title>
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-white font-serif overflow-x-hidden">
+
+    <div id="background-effects">
+        <div id="ripple-container"></div>
+    </div>
+
+    <div id="app-content" class="relative">
+        <header id="hero" class="h-screen w-screen flex items-center justify-center text-center flex-col" style="cursor: grabbing;">
+            <h1 class="text-7xl md:text-9xl font-extralight text-white tracking-widest" style="text-shadow: 0 0 25px rgba(0,0,0,0.7);">test</h1>
+            <p class="text-xl md:text-2xl mt-4 font-light text-white" style="text-shadow: 0 0 15px rgba(0,0,0,0.5);">
+                Nature's Serenity, Bottled.
+            </p>
+        </header>
+
+        <div id="petal-container"></div>
+
+        <main class="py-24 px-4 sm:px-6 lg:px-8">
+            <div class="container mx-auto">
+                <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 md:gap-12">
+                    
+                </div>
+            </div>
+        </main>
+
+        <footer id="footer" class="relative py-20 px-4 sm:px-6 lg:px-8 text-white text-center mt-24 overflow-hidden">
+            <div class="footer-svg-decorations">
+                <svg width="100%" height="100%" viewBox="0 0 1400 300" preserveAspectRatio="xMidYMid slice" class="absolute inset-0 opacity-90">
+                    <!-- Base Layer - Long, sweeping vines -->
+                    <path class="deco-vine" d="M -50,150 Q 100,50 250,160 T 500,150 T 750,160 T 1000,150 T 1250,160 T 1500,150" style="animation-delay: 0s;"></path>
+                    <path class="deco-vine" d="M -50,250 Q 150,350 300,240 T 600,250 T 900,240 T 1200,250 T 1500,240" style="animation-delay: 0.5s;"></path>
+                    <path class="deco-vine" d="M -50,50 Q 200,-50 400,60 T 800,50 T 1200,60 T 1500,50" style="animation-delay: 1s;"></path>
+
+                    <!-- Mid Layer - Shorter tendrils and branches -->
+                    <path class="deco-vine" d="M 100,200 Q 150,180 200,210" style="animation-delay: 2s; stroke-width: 0.8px;"></path>
+                    <path class="deco-vine" d="M 350,100 Q 400,120 450,90" style="animation-delay: 2.5s; stroke-width: 0.8px;"></path>
+                    <path class="deco-vine" d="M 600,280 Q 650,300 700,270" style="animation-delay: 3s; stroke-width: 0.8px;"></path>
+                    <path class="deco-vine" d="M 950,80 Q 1000,60 1050,90" style="animation-delay: 3.5s; stroke-width: 0.8px;"></path>
+                    <path class="deco-vine" d="M 1250,200 Q 1300,180 1350,210" style="animation-delay: 4s; stroke-width: 0.8px;"></path>
+
+                    <!-- Large Blooms -->
+                    <circle class="deco-bloom-main" cx="250" cy="160" r="10" style="animation-delay: 5s;"></circle>
+                    <circle class="deco-bloom-main" cx="750" cy="160" r="12" style="animation-delay: 5.2s;"></circle>
+                    <circle class="deco-bloom-main" cx="1250" cy="160" r="10" style="animation-delay: 5.4s;"></circle>
+                    <circle class="deco-bloom-main" cx="400" cy="60" r="9" style="animation-delay: 5.6s;"></circle>
+                    <circle class="deco-bloom-main" cx="900" cy="240" r="11" style="animation-delay: 5.8s;"></circle>
+
+                    <!-- Accent Blooms -->
+                    <circle class="deco-bloom-accent" cx="50" cy="100" r="5" style="animation-delay: 6s;"></circle>
+                    <circle class="deco-bloom-accent" cx="150" cy="280" r="6" style="animation-delay: 6.2s;"></circle>
+                    <circle class="deco-bloom-accent" cx="300" cy="30" r="4" style="animation-delay: 6.4s;"></circle>
+                    <circle class="deco-bloom-accent" cx="500" cy="200" r="7" style="animation-delay: 6.6s;"></circle>
+                    <circle class="deco-bloom-accent" cx="650" cy="100" r="5" style="animation-delay: 6.8s;"></circle>
+                    <circle class="deco-bloom-accent" cx="820" cy="280" r="6" style="animation-delay: 7s;"></circle>
+                    <circle class="deco-bloom-accent" cx="1000" cy="200" r="7" style="animation-delay: 7.2s;"></circle>
+                    <circle class="deco-bloom-accent" cx="1150" cy="40" r="4" style="animation-delay: 7.4s;"></circle>
+                    <circle class="deco-bloom-accent" cx="1350" cy="280" r="6" style="animation-delay: 7.6s;"></circle>
+
+                    <!-- Leaves -->
+                    <path class="deco-leaf" d="M 240 170 C 245 165, 255 165, 260 170 L 250 185 Z" style="animation-delay: 8s;"></path>
+                    <path class="deco-leaf" d="M 410 70 C 415 65, 425 65, 430 70 L 420 85 Z" style="animation-delay: 8.2s;"></path>
+                    <path class="deco-leaf" d="M 740 172 C 745 167, 755 167, 760 172 L 750 187 Z" style="animation-delay: 8.4s;"></path>
+                    <path class="deco-leaf" d="M 890 250 C 895 245, 905 245, 910 250 L 900 265 Z" style="animation-delay: 8.6s;"></path>
+                    <path class="deco-leaf" d="M 1240 170 C 1245 165, 1255 165, 1260 170 L 1250 185 Z" style="animation-delay: 8.8s;"></path>
+                    <path class="deco-leaf" d="M 180 50 C 185 45, 195 45, 200 50 L 190 65 Z" style="animation-delay: 9s;"></path>
+                    <path class="deco-leaf" d="M 580 120 C 585 115, 595 115, 600 120 L 590 135 Z" style="animation-delay: 9.2s;"></path>
+                    <path class="deco-leaf" d="M 1080 250 C 1085 245, 1095 245, 1100 250 L 1090 265 Z" style="animation-delay: 9.4s;"></path>
+                </svg>
+            </div>
+            <div class="footer-content relative z-10">
+                <h2 class="text-4xl font-light mb-8">Ethereal Bloom</h2>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="#" class="hover:opacity-75 transition-opacity"><i data-lucide="instagram" class="w-6 h-6"></i></a>
+                    <a href="#" class="hover:opacity-75 transition-opacity"><i data-lucide="facebook" class="w-6 h-6"></i></a>
+                    <a href="#" class="hover:opacity-75 transition-opacity"><i data-lucide="twitter" class="w-6 h-6"></i></a>
+                    <a href="#" class="hover:opacity-75 transition-opacity"><i data-lucide="pinterest" class="w-6 h-6"></i></a>
+                </div>
+                <div class="footer-links space-x-6 mb-8 text-sm font-light">
+                    <a href="#" class="hover:underline">Contact</a>
+                    <a href="#" class="hover:underline">Shipping &amp; Returns</a>
+                    <a href="#" class="hover:underline">Privacy Policy</a>
+                </div>
+                <p class="text-xs font-extralight opacity-70">© 2025 Ethereal Bloom. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script type="module" src="script.js"></script>
+
+
+</body></html>
